@@ -1551,25 +1551,21 @@
   }
 
   .home-video {
-    display: grid;
-    place-items: center;
     margin-top: 1.25rem;
     max-width: 52rem;
-    aspect-ratio: 16 / 9;
+    overflow: hidden;
     border: 1px solid color-mix(in oklab, var(--color-line) 80%, transparent);
     border-radius: 1.25rem;
-    background:
-      radial-gradient(ellipse 70% 80% at 50% 40%, rgba(90, 125, 108, 0.16), transparent 70%),
-      var(--color-pine-dark);
-    color: #f7faf8;
+    background: var(--color-pine-dark);
   }
 
-  .home-video__label {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 650;
-    font-size: clamp(1.2rem, 2.4vw, 1.6rem);
-    letter-spacing: -0.02em;
+  .home-video__player {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    vertical-align: middle;
+    background: #0f201c;
   }
 
   .home-trust {

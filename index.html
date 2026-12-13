@@ -375,8 +375,17 @@
           <div class="home-families__demo">
             <a class="btn btn-secondary" href="#demo">See Lumina in Action — 1-Minute Tour</a>
           </div>
-          <div id="demo" class="home-video" role="group" aria-label="1-minute tour">
-            <p class="home-video__label">1-minute tour</p>
+          <div id="demo" class="home-video">
+            <video
+              class="home-video__player"
+              controls
+              playsinline
+              preload="metadata"
+              aria-label="Lumina 1-minute tour"
+            >
+              <source src="assets/videos/lumina-1-minute-tour.mp4" type="video/mp4" />
+              Your browser does not support this video. Please contact us for a demo.
+            </video>
           </div>
         </div>
       </section>
